@@ -1,5 +1,5 @@
 _Public interface **IGeometric**_ содержит в себе:
-* _void Move(Vector delta)_
+* `void Move(Vector delta)`
 -> Метод получает на вход вектор дельта. Параллельно перемещает объект по добавленным точкам.
 * _void Rotate(double angle, Point? rotationCenter=null)_
 -> Метод получает на вход угол и центр вращения. Поворачивает объект на заданный угол.
