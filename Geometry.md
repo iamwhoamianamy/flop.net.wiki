@@ -64,7 +64,7 @@ _Public static class **Ellipse**_ класса _**Polygon**_ включает в
 * `private double Width { get; set; }`
 -> Свойство взаимодействует с шириной эллипса из внешнего кода.
 * `public Ellipse(PointCollection points) : base(points, true) `
--> Метод вычисляет высоту и ширину (оси) эллипса.
+-> Конструктор создает Эллипс.
 * `public override void Scale(Point scale, Point? scalePoint = null)`
 -> Метод изменяет число точек при изменении размеров эллипса и масштабирует эллипс, чтобы не падало качество изображения.
 
