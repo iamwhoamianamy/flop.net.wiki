@@ -57,6 +57,10 @@ _Public static class **Polygon**_ интерфейса _**IGeometric**_ сост
 -> Метод масштабирует фигуру.
 * `public virtual Polygon AddPoint(Point newPoint)`
 -> Метод добавляет новую точку многоугольнику, проверяя его замкнутость.
+* `public void HorizontalFlip(Point flipPoint)`
+-> Метод горизонтально отражает фигуру.
+* `public void VerticalFlip(Point flipPoint)`
+-> Метод вертикально отражает фигуру.
 
 _Public static class **Ellipse**_ класса _**Polygon**_ включает в себя:
 * `private double Height { get; set; }`
